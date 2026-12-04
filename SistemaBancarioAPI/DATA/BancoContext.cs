@@ -6,9 +6,9 @@ namespace SistemaBancarioAPI.DATA
     public class BancoContext : DbContext
     {
         public BancoContext(DbContextOptions<BancoContext> options)
-        : base(options)
-        {
-        }
+        : base(options) { }
+       
+        
 
         public DbSet<Conta> Contas { get; set; }
 

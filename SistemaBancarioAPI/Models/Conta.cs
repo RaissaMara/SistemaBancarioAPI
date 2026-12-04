@@ -6,7 +6,7 @@
 
         public string Titular { get; set; }
 
-        public string TipoConta { get; set; } // Corrente, Poupança
+        public string TipoConta { get; set; } // Corrente, Poupança, Empresarial
 
         public decimal Saldo { get; set; }
     }
